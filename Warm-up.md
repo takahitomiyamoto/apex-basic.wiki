@@ -25,7 +25,7 @@ public class OlderAccountsUtility {
 }
 ```
 
-## 参考
+## 対象の Trailhead
 
 - [クイックスタート: Apex](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-apex)
 
