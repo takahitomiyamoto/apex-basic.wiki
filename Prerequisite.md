@@ -18,6 +18,6 @@ Trailhead では練習用の開発環境を作成できます。これを使っ�
 
 ※手順を書く
 
->  <a href="https://github.com/takahitomiyamoto/apex-basic/wiki">前に戻る</a>
->  |
->  <a href="https://github.com/takahitomiyamoto/apex-basic/wiki/Warm-up">次に進む</a>
+> [前に戻る](https://github.com/takahitomiyamoto/apex-basic/wiki)
+> |
+> [次に進む](https://github.com/takahitomiyamoto/apex-basic/wiki/Warm-up)
