@@ -48,7 +48,12 @@ Trailhead サイトから Trailhead Playground を起動する際にはログイ
 
 # Visual Studio Code
 
-Trailhead では練習用の開発環境を作成できます。これを使って、Apex を書いていきましょう。すでに持っている場合は、次のセクションへ。
+Visual Studio Code を利用して Salesforce の IDE（統合開発環境）をセットアップしましょう。
+すでにセットアップ済みの場合（あるいは時間がない場合）は、次のセクションへ。
+
+1. [Get Started with Visual Studio Code](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-vscode-salesforce/start-vscode)
+1. [Make Visual Studio Code Salesforce Ready](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-vscode-salesforce/vscode-salesforce-ready)
+1. [Use Visual Studio Code for Salesforce Development](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-vscode-salesforce/use-vscode-for-salesforce)
 
 ---
 
