@@ -4,12 +4,10 @@
 
 1. [https://developer.salesforce.com/signup](https://developer.salesforce.com/signup) でアクセスする。
 1. 必要な情報を入力してサインアップする。
-   | 項目 | 内容 | 例 |
-   |:--|:--|:--|
-   | メール | いますぐ受け取れるメールアドレス | takahito@miyamoto.sample.jp|
-   | ユーザ名 | メールアドレス.id.本日日付.trailhead | takahito@miyamoto.sample.jp.id.20190717.trailhead |
-
-※手順を書く
+1. 件名「Salesforce へようこそ: アカウントを確認してください」のメールを開いて「アカウントを確認」をクリックする。
+1. 好きなパスワードと秘密の質問を設定して「パスワードを変更」をクリックする。
+1. 「会社の設定」> 「組織情報」へと進み、「編集」をクリックする。
+1. 「言語のデフォルト値」を "英語" に変更して「保存」をクリックする。
 
 # Trailhead
 
