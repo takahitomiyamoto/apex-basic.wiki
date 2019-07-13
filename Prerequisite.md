@@ -17,3 +17,11 @@
 Trailhead では練習用の開発環境を作成できます。これを使って、Apex を書いていきましょう。すでに持っている場合は、次のセクションへ。
 
 ※手順を書く
+
+<div style="text-align: center;">
+ <--
+ <a href="https://github.com/takahitomiyamoto/apex-basic/wiki">前に戻る</a>
+ |
+ <a href="https://github.com/takahitomiyamoto/apex-basic/wiki/Warm-up">次に進む</a>
+ -->
+</div>
