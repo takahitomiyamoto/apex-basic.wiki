@@ -36,3 +36,11 @@ Visual Studio Code をインストールしましょう。
 - [Best Practices for Deployments with Large Data Volumes](https://developer.salesforce.com/docs/atlas.en-us.salesforce_large_data_volumes_bp.meta/salesforce_large_data_volumes_bp/ldv_deployments_introduction.htm)
 
 ## 上級 Lv. 3
+
+---
+
+<<---
+[前に戻る](https://github.com/takahitomiyamoto/apex-basic/wiki/Warm-up)
+|
+[次に進む](https://github.com/takahitomiyamoto/apex-basic/wiki/Next-Step)
+--->>
