@@ -2,6 +2,16 @@
 
 ## 初級 Lv. 1
 
+---
+
+<<---
+[前に戻る](https://github.com/takahitomiyamoto/apex-basic/wiki/Warm-up)
+|
+[次に進む](https://github.com/takahitomiyamoto/apex-basic/wiki/Next-Step)
+--->>
+
+---
+
 _以下、現在工事中です。お楽しみに ..._
 
 ↓↓↓
