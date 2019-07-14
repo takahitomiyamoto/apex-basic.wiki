@@ -1,29 +1,13 @@
 # クイックスタート: Apex
 
 演習問題へ入る前に、簡単な Apex クラスを書いてみましょう。
-Trailhead と同じ内容なので、バッジも獲得できます。
+Trailhead と同じ内容なので、ついでにバッジも獲得できます。
 
-```java
-public class OlderAccountsUtility {
-}
-```
+## 問題
 
-```java
-public class OlderAccountsUtility {
-  public static void updateOlderAccounts() {
-    Account[] oldAccounts = [
-      SELECT Id, Description
-      FROM Account
-      ORDER BY CreatedDate ASC
-      LIMIT 5
-    ];
-    for (Account acct : oldAccounts) {
-        acct.Description = 'Heritage Account';
-    }
-    update oldAccounts;
-  }
-}
-```
+## 解答
+
+> [OlderAccountsUtility.cls](https://github.com/takahitomiyamoto/apex-basic/blob/master/force-app/main/default/classes/OlderAccountsUtility.cls)
 
 ## 対象の Trailhead
 
