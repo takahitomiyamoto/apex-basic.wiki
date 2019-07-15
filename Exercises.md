@@ -4,7 +4,7 @@
 
 データベースを操作する Apex クラスを書いてみましょう。Trailhead と同じ内容なので、ついでにバッジも獲得できます。
 
-## 問題
+### 問題
 
 次の要件を満たす Apex クラスを作成しましょう。
 
@@ -37,13 +37,13 @@
 - 「Execute」をクリックする。
 - 説明(Description) 項目の値がすべて "Heritage Account" になっていることを確認する。
 
-## 解答
+### 解答
 
-### コード
+#### コード
 
-> [OlderAccountsUtility.cls](https://github.com/takahitomiyamoto/apex-basic/blob/master/force-app/main/default/classes/OlderAccountsUtility.cls)
+- [OlderAccountsUtility.cls](https://github.com/takahitomiyamoto/apex-basic/blob/master/force-app/main/default/classes/OlderAccountsUtility.cls)
 
-### SOQL 実行結果
+#### SOQL 実行結果
 
 > | Name                                | Description      |
 > | :---------------------------------- | :--------------- |
@@ -53,9 +53,25 @@
 > | Dickenson plc                       | Heritage Account |
 > | Grand Hotels & Resorts Ltd          | Heritage Account |
 
-## 対象の Trailhead
+### 対象の Trailhead
 
 - [クイックスタート: Apex](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-apex)
+
+## 初級 Lv. 2
+
+### 問題
+
+### 解答
+
+#### コード
+
+- []()
+
+#### SOQL 実行結果
+
+### 対象の Trailhead
+
+- []()
 
 ---
 
@@ -71,14 +87,12 @@ _... 以下、現在工事中です。お楽しみに。 ..._
 
 ↓↓↓
 
-## 初級 Lv. 2
+## 初級 Lv. 3
 
 ### 参考
 
 - [Find and Fix Bugs with Apex Replay Debugger](https://trailhead.salesforce.com/ja/content/learn/projects/find-and-fix-bugs-with-apex-replay-debugger)
 - [Debugging, Testing, and Deploying Apex](https://developer.salesforce.com/docs/atlas.en-us.apexcode.meta/apexcode/apex_debug_test_deploy.htm)
-
-## 初級 Lv. 3
 
 ## 中級 Lv. 1
 
