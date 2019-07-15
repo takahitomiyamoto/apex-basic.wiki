@@ -2,4 +2,5 @@
   - [Prerequisite](https://github.com/takahitomiyamoto/apex-basic/wiki/Prerequisite)
   - [Warm-up](https://github.com/takahitomiyamoto/apex-basic/wiki/Warm-up)
   - [Exercises](https://github.com/takahitomiyamoto/apex-basic/wiki/Exercises)
+    - [Beginner Lv. 1](https://github.com/takahitomiyamoto/apex-basic/wiki/Beginner-Level-1)
   - [Next Step](https://github.com/takahitomiyamoto/apex-basic/wiki/Next-Step)
