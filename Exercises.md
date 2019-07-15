@@ -9,36 +9,49 @@
 次の要件を満たす Apex クラスを作成しましょう。
 
 - クラス名: OlderAccountsUtility
-- 修飾子: public
-  - メソッド名: updateOlderAccounts
-  - 修飾子: public static
-  - 戻り値の型: void
-    - 作成日が最も古い 5 件の取引先(Account) レコードを抽出する。
-    - ループ文で 1 件ずつ取り出し、説明(Description) 項目の値を "Heritage Account" とする。
-    - レコードを更新する。
+  - 修飾子: public
+    - メソッド名: updateOlderAccounts
+      - 修飾子: public static
+      - 戻り値の型: void
+      - 作成日が最も古い 5 件の取引先(Account) レコードを抽出する。
+      - ループ文で 1 件ずつ取り出し、説明(Description) 項目の値を "Heritage Account" とする。
+      - レコードを更新する。
 
-作成完了したら、Trailhead Playground にログインして、結果を確認しましょう。
+書いたコードの動作を確認しましょう。
 
-- 歯車マーク > 「Developer Console」をクリックする。
-- 上のメニューの「Debug」 > 「Open Execute Anonymous Window」をクリックする。
+- Developer Console の上のメニューの「Debug」 > 「Open Execute Anonymous Window」をクリックする。
 - 次のコードを書く。
 
   ```java
   OlderAccountsUtility.updateOlderAccounts();
   ```
 
-- 下の「Query Editor」をクリックする。
-- 次の SOQL を書いて、「Execute」をクリックする。
+- 「Open Log」をチェックし、「Execute」をクリックする。
+- 「Query Editor」をクリックする。
+- 次の SOQL を書く。
 
   ```sql
-  SELECT Id, Description FROM Account ORDER BY CreatedDate ASC LIMIT 5
+  SELECT Name, Description FROM Account ORDER BY CreatedDate ASC LIMIT 5
   ```
 
+- 「Execute」をクリックする。
 - 説明(Description) 項目の値がすべて "Heritage Account" になっていることを確認する。
 
 ## 解答
 
+### コード
+
 > [OlderAccountsUtility.cls](https://github.com/takahitomiyamoto/apex-basic/blob/master/force-app/main/default/classes/OlderAccountsUtility.cls)
+
+### SOQL 実行結果
+
+> | Name                                | Description      |
+> | :---------------------------------- | :--------------- |
+> | Edge Communications                 | Heritage Account |
+> | Burlington Textiles Corp of America | Heritage Account |
+> | Pyramid Construction Inc.           | Heritage Account |
+> | Dickenson plc                       | Heritage Account |
+> | Grand Hotels & Resorts Ltd          | Heritage Account |
 
 ## 対象の Trailhead
 
