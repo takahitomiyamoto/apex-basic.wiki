@@ -39,21 +39,21 @@
 
 ### コード
 
-> [OlderAccountsUtility.cls](https://github.com/takahitomiyamoto/apex-basic/blob/master/force-app/main/default/classes/OlderAccountsUtility.cls)
+- [OlderAccountsUtility.cls](https://github.com/takahitomiyamoto/apex-basic/blob/master/force-app/main/default/classes/OlderAccountsUtility.cls)
 
 ### SOQL 実行結果
 
-> | Name                                | Description      |
-> | :---------------------------------- | :--------------- |
-> | Edge Communications                 | Heritage Account |
-> | Burlington Textiles Corp of America | Heritage Account |
-> | Pyramid Construction Inc.           | Heritage Account |
-> | Dickenson plc                       | Heritage Account |
-> | Grand Hotels & Resorts Ltd          | Heritage Account |
+| Name                                | Description      |
+| :---------------------------------- | :--------------- |
+| Edge Communications                 | Heritage Account |
+| Burlington Textiles Corp of America | Heritage Account |
+| Pyramid Construction Inc.           | Heritage Account |
+| Dickenson plc                       | Heritage Account |
+| Grand Hotels & Resorts Ltd          | Heritage Account |
 
 ## 対象の Trailhead
 
-> [クイックスタート: Apex](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-apex)
+- [クイックスタート: Apex](https://trailhead.salesforce.com/ja/content/learn/projects/quickstart-apex)
 
 ---
 
