@@ -41,7 +41,7 @@
 
 - [OlderAccountsUtility.cls](https://github.com/takahitomiyamoto/apex-basic/blob/master/force-app/main/default/classes/OlderAccountsUtility.cls)
 
-### SOQL 実行結果
+### 実行結果
 
 | Name                                | Description      |
 | :---------------------------------- | :--------------- |
