@@ -11,6 +11,7 @@
     - メソッド名: updateOlderAccounts
       - 修飾子: public static
       - 戻り値の型: void
+      - 引数: なし
       - 作成日が最も古い 5 件の取引先(Account) レコードを抽出する。
       - ループ文で 1 件ずつ取り出し、説明(Description) 項目の値を "Heritage Account" とする。
       - レコードを更新する。

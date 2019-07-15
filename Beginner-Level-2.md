@@ -10,9 +10,9 @@
   - 修飾子: public with sharing
     - メソッド名: selectAccounts
       - 修飾子: public
-      - 引数: Integer count (レコード件数)
       - 戻り値の型: void
-      - 作成日が最も古い取引先(Account)レコードを引数で指定した件数だけ抽出する。
+      - 引数: Integer count (レコード件数)
+      - 作成日が最も古い取引先(Account)レコードを引数に指定した件数だけ抽出する。
       - ループ文で 1 件ずつ取り出し、取引先名(Name)をログに出力する。
       - 出力例
         ```log
