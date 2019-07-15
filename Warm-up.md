@@ -5,7 +5,7 @@ Trailhead と同じ内容なので、ついでにバッジも獲得できます�
 
 ## 問題
 
-次の要件を満たす Apex クラスを作成して、結果を確認しましょう。
+次の要件を満たす Apex クラスを作成しましょう。
 
 - クラス名: OlderAccountsUtility
 - 修飾子: public
@@ -15,6 +15,25 @@ Trailhead と同じ内容なので、ついでにバッジも獲得できます�
     - 作成日が最も古い 5 件の取引先(Account) レコードを抽出する。
     - ループ文で 1 件ずつ取り出し、説明(Description) 項目の値を "Heritage Account" とする。
     - レコードを更新する。
+
+作成完了したら、Trailhead Playground にログインして、結果を確認しましょう。
+
+- 歯車マーク > 「Developer Console」をクリックする。
+- 上のメニューの「Debug」 > 「Open Execute Anonymous Window」をクリックする。
+- 次のコードを書く。
+
+  ```java
+  OlderAccountsUtility.updateOlderAccounts();
+  ```
+
+- 下の「Query Editor」をクリックする。
+- 次の SOQL を書いて、「Execute」をクリックする。
+
+  ```sql
+  SELECT Id, Description FROM Account ORDER BY CreatedDate ASC LIMIT 5
+  ```
+
+- 説明(Description) 項目の値がすべて "Heritage Account" になっていることを確認する。
 
 ## 解答
 
