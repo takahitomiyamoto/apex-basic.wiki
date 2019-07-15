@@ -13,10 +13,10 @@
       - 引数: Integer count (レコード件数)
       - 戻り値の型: void
       - 作成日が最も古い取引先(Account)レコードを引数で指定した件数だけ抽出する。
-      - ループ文で 1 件ずつ取り出し、取引先名(Name)と説明(Description)をログに出力する。
+      - ループ文で 1 件ずつ取り出し、取引先名(Name)をログに出力する。
       - 出力例
         ```log
-        Name: xxx | Description: xxx
+        Name: xxx
         ```
 
 書いたコードの動作を確認しましょう。
@@ -41,11 +41,11 @@
 ### 実行結果
 
 ```log
-|DEBUG|Name: Edge Communications | Description: Heritage Account
-|DEBUG|Name: Burlington Textiles Corp of America | Description: Heritage Account
-|DEBUG|Name: Pyramid Construction Inc. | Description: Heritage Account
-|DEBUG|Name: Dickenson plc | Description: Heritage Account
-|DEBUG|Name: Grand Hotels & Resorts Ltd | Description: Heritage Account
+|DEBUG|Name: Edge Communications
+|DEBUG|Name: Burlington Textiles Corp of America
+|DEBUG|Name: Pyramid Construction Inc.
+|DEBUG|Name: Dickenson plc
+|DEBUG|Name: Grand Hotels & Resorts Ltd
 ```
 
 ---
