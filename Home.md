@@ -47,8 +47,8 @@ Apex を基礎から学習していきましょう。
 
 ---
 
-<<---
+<--
 前に戻る
 |
 [次に進む](https://github.com/takahitomiyamoto/apex-basic/wiki/Prerequisite)
---->>
+-->

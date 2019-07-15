@@ -57,8 +57,8 @@ Visual Studio Code を利用して Salesforce の IDE（統合開発環境）を
 
 ---
 
-<<---
+<--
 [前に戻る](https://github.com/takahitomiyamoto/apex-basic/wiki)
 |
 [次に進む](https://github.com/takahitomiyamoto/apex-basic/wiki/Warm-up)
---->>
+-->

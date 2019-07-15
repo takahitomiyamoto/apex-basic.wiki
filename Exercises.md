@@ -59,11 +59,11 @@
 
 ---
 
-<<---
+<--
 [前に戻る](https://github.com/takahitomiyamoto/apex-basic/wiki/Warm-up)
 |
 [次に進む](https://github.com/takahitomiyamoto/apex-basic/wiki/Next-Step)
---->>
+-->
 
 ---
 
@@ -109,8 +109,8 @@ _... 以下、現在工事中です。お楽しみに。 ..._
 
 ---
 
-<<---
+<--
 [前に戻る](https://github.com/takahitomiyamoto/apex-basic/wiki/Warm-up)
 |
 [次に進む](https://github.com/takahitomiyamoto/apex-basic/wiki/Next-Step)
---->>
+-->
