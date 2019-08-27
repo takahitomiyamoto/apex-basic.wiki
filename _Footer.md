@@ -1,4 +1,4 @@
 &copy; 2019 Takahito Miyamoto [@takahito0508](https://twitter.com/takahito0508)
 
-#HappyCoding !! #Trailheart #Multiplier | 16x #CertifiedPro | #SalesforceSaturday
+#HappyCoding !! #Trailheart #Multiplier | 17x #CertifiedPro | #SalesforceSaturday
 @SFSatTokyo @SFSatAkasaka | #AccentureCloudFirst | #AlwaysBeLearning #DontStopDeploying
